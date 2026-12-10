@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+		<title>Soft Stitch Studio - Crochet &amp; Embroidery</title>
+		<link rel="stylesheet" href="css/style.css" type="text/css" />
+		<!--[if IE 6]>
+			<link rel="stylesheet" href="css/ie6.css" type="text/css" />
+		<![endif]-->
+		<!--[if IE 7]>
+			<link rel="stylesheet" href="css/ie7.css" type="text/css" />
+		<![endif]-->
+		<!-- INDEX-ONLY CSS START -->
+		<style id="index-only-style">
+			#soft-stitch-widget {
+				background: #fff7fa;
+				border: 2px dashed #d9829b;
+				border-radius: 10px;
+				padding: 16px;
+				margin: 18px 0;
+			}
+			#soft-stitch-widget h3 {
+				color: #9e3b5b;
+				margin-top: 0;
+			}
+			#soft-stitch-widget input {
+				padding: 6px 10px;
+				margin: 4px 6px 8px 0;
+				border: 1px solid #d9829b;
+				border-radius: 6px;
+			}
+			#soft-stitch-widget button {
+				padding: 7px 14px;
+				background: #c95b7e;
+				color: #ffffff;
+				border: none;
+				border-radius: 6px;
+				cursor: pointer;
+			}
+			#stitch-result {
+				margin-top: 10px;
+				font-weight: bold;
+				color: #5a2336;
+			}
+		</style>
+		<!-- INDEX-ONLY CSS END -->
+	</head>
+	<body>
+		<div class="header">
+			<div>
+				<a href="index.html" id="logo"><img src="images/logo.png" alt="Soft Stitch Studio logo"/></a>
+				<div class="navigation">
+					<ul class="first">
+						<li class="first"><a href="jewelry.html">CHARMS &amp; PINS</a></li>
+						<li><a href="accessories.html">BEST SELLERS</a></li>
+						<li><a href="blog.html">STITCH LOG</a></li>
+					</ul>
+					<ul>
+						<li><a href="about.html">About Studio</a></li>
+						<li><a href="shoes.html">Keepsakes</a></li>
+						<li><a href="new_arrival.html">Custom Orders</a></li>
+					</ul>
+				</div>
+				<form action="" class="search">
+					<input type="text" value="search stitches" onblur="this.value=!this.value?'search stitches':this.value;" onfocus="this.select()" onclick="this.value='';"/>
+					<input type="submit" id="submit" value=""/>
+				</form>
+			</div>
+			<div id="navigation">
+				<ul>
+					<li class="selected"><a href="index.html">Home</a></li>
+					<li><a href="new_arrival.html">New Drops</a></li>
+					<li><a href="apparel.html">Plushies</a></li>
+					<li><a href="beauty_care.html">Yarn &amp; Care</a></li>
+					<li><a href="shoes.html">Keepsakes</a></li>
+					<li><a href="accessories.html">Hoops &amp; Bags</a></li>
+					<li><a href="jewelry.html">Mini Charms</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="body">
+			<div class="featured">
+				<a href="blog.html"><img src="images/advertisement.jpg" alt="Handmade crochet star garland banner"/></a>
+				<div class="gallery">
+					<a href="new_arrival.html"><img src="images/soft-stitch-banner.png" alt="Soft Stitch Studio handmade drops banner"/></a>
+					<ul class="first">
+						<li><a href="new_arrival.html"><img src="images/crochet-tiny-bunny.jpg" alt="Handmade tiny crochet bunny"/></a></li>
+						<li><a href="new_arrival.html"><img src="images/girly-cute-sheep-embroidery.jpg" alt="Cute sheep hand embroidery"/></a></li>
+						<li><a href="new_arrival.html"><img src="images/pastel-floss.jpg" alt="Pastel embroidery floss threads"/></a></li>
+					</ul>
+					<ul>
+						<li><a href="new_arrival.html"><img src="images/pattern-hoop.jpg" alt="Embroidery hoop with stitch pattern"/></a></li>
+						<li><a href="new_arrival.html"><img src="images/bunny-hoop.jpg" alt="Bunny embroidery hoop"/></a></li>
+						<li><a href="new_arrival.html"><img src="images/weather-hoop.jpg" alt="Botanical embroidery hoop"/></a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="article">
+				<div class="first">
+					<h3>Welcome to Soft Stitch Studio</h3>
+					<p>Small-batch handmade crochet plushies, floral embroidery hoops, and cozy stitched gifts made slowly by hand.</p>
+					<p>Every piece starts with soft cotton yarn or embroidery floss, gentle stitchwork, and lots of patience.</p>
+					<p>Base layout adapted from <a href="https://freewebsitetemplates.com/preview/herdesignswebtemplate/index.html">Her Designs Template on Free Website Templates</a>.</p>
+					<p>Browse our latest drops or check out care tips for keeping threads neat and bright.</p>
+				</div>
+				<div>
+					<h3>Handmade Notes</h3>
+					<p>Custom names, mini flowers, and cozy gifts stitched to order when studio slots are open.</p>
+					<a href="new_arrival.html">See New Drops</a>
+					<a href="about.html">About Soft Stitch Studio</a>
+
+					<!-- INDEX-ONLY CUSTOM JS WIDGET START -->
+					<div id="soft-stitch-widget">
+						<h3>Custom Stitch Estimate</h3>
+						<label for="craftItemInput">Craft item:</label><br/>
+						<input type="text" id="craftItemInput" placeholder="e.g. Daisy Hoop"/>
+						<br/>
+						<label for="stitchCountInput">Estimated hours:</label><br/>
+						<input type="number" id="stitchCountInput" min="1" max="100" value="3"/>
+						<br/>
+						<button type="button" id="estimateBtn" onclick="calculateStitchEstimate()">Calculate Estimate</button>
+						<p id="stitch-result">Type an item and hours, then click Calculate Estimate.</p>
+					</div>
+					<!-- INDEX-ONLY CUSTOM JS WIDGET END -->
+				</div>
+				<div class="connect">
+					<h2>Stitch with us</h2>
+					<a href="blog.html" id="facebook">Stitch Log</a>
+					<a href="new_arrival.html" id="twitter">New Drops</a>
+					<a href="about.html" id="comments">Studio Info</a>
+					<a href="accessories.html" id="flickr">Gallery</a>
+				</div>
+			</div>
+		</div>
+		<div class="footer">
+			<p>&#169; 2026 Soft Stitch Studio. All Rights Reserved. | Student ID: 26224036 | Name: Phoo Myat Nay Chi Aung</p>
+		</div>
+
+		<!-- INDEX-ONLY JAVASCRIPT START -->
+		<script>
+			alert("Welcome to Soft Stitch Studio!");
+
+			function calculateStitchEstimate() {
+				var itemName = document.getElementById("craftItemInput").value.trim();
+				var hours = parseFloat(document.getElementById("stitchCountInput").value);
+				var resultBox = document.getElementById("stitch-result");
+
+				if (!itemName) {
+					itemName = "Handmade Stitch Piece";
+				}
+				if (isNaN(hours) || hours <= 0) {
+					resultBox.textContent = "Please enter at least 1 hour.";
+					return;
+				}
+
+				var total = Math.round(hours * 12);
+				resultBox.textContent = itemName + " (" + hours + "h): approx. $" + total + " craft estimate.";
+			}
+		</script>
+		<!-- INDEX-ONLY JAVASCRIPT END -->
+	</body>
+</html>
